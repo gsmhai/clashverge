@@ -9,6 +9,7 @@ import SettingSystem from '@/components/setting/setting-system'
 import SettingVergeAdvanced from '@/components/setting/setting-verge-advanced'
 import SettingVergeBasic from '@/components/setting/setting-verge-basic'
 import { SettingsSearch } from '@/components/setting/settings-search'
+import { ProxyQuickToggles } from '@/components/shared/proxy-quick-toggles'
 import { showNotice } from '@/services/notice-service'
 import { useThemeMode } from '@/services/states'
 import { openExternalUrl } from '@/utils/open-external-url'
@@ -54,6 +55,9 @@ const SettingPage = () => {
               }}
             >
               {searchHeader}
+              <ButtonGroup variant="contained">
+                <ProxyQuickToggles />
+              </ButtonGroup>
               <ButtonGroup
                 variant="contained"
                 aria-label={t('settings.page.actionsGroupLabel')}

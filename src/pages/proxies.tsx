@@ -17,6 +17,7 @@ import {
   type ProxyChainItem,
 } from '@/components/proxy/proxy-chain-model'
 import { ProxyGroups } from '@/components/proxy/proxy-groups'
+import { ProxyQuickToggles } from '@/components/shared/proxy-quick-toggles'
 import { CLASH_MODES } from '@/hooks/clash-mode'
 import { useClashModeController } from '@/hooks/use-clash-mode-controller'
 import {
@@ -141,6 +142,9 @@ const ProxyPage = () => {
       }
       header={
         <Box sx={{ display: 'flex', alignItems: 'center', gap: 1 }}>
+          <Box sx={{ display: 'flex', alignItems: 'center', gap: 0.5, mr: 1 }}>
+            <ProxyQuickToggles />
+          </Box>
           <ProviderButton />
 
           <ButtonGroup size="small">
